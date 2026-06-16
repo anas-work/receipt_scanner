@@ -1,0 +1,66 @@
+# Environment & API Keys
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Data & Caches (regenerated on each run)
+data/interim/ocr_text/
+data/interim/gemini_cache/
+data/interim/preprocessed_images/
+data/processed/json/
+data/processed/validation/
+
+# Outputs (can be regenerated)
+outputs/json/
+outputs/reports/
+outputs/logs/
+
+# OS & Temp
+Thumbs.db
+*.tmp
+*.bak
+
+# Project-internal reference (do not distribute)
+PROJECT_EXPLANATION.md
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb

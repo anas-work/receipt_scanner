@@ -1,0 +1,40 @@
+paths:
+  input_dir: data/raw/input_files
+
+  ground_truth: data/raw/true_values/true_values.csv
+
+  preprocessed_dir: data/interim/preprocessed_images
+
+  ocr_text_dir: data/interim/ocr_text
+
+  gemini_cache_dir: data/interim/gemini_cache
+
+  json_output_dir: data/processed/json
+
+  validation_dir: data/processed/validation
+
+  logs_dir: outputs/logs
+
+
+products:
+  - milho
+  - soja
+  - sorgo
+
+
+ocr:
+  language: pt
+  quiet: true
+
+
+logging:
+  level: INFO
+
+
+extraction:
+  engine: hybrid
+  preprocess_method: threshold
+
+
+gemini:
+  model: gemini-2.5-flash

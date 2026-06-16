@@ -1,0 +1,29 @@
+# OCR
+paddleocr
+paddlepaddle
+
+# Gemini API
+google-genai
+
+# Image Processing
+opencv-python
+Pillow
+
+# Data Handling
+pandas
+numpy
+
+# PDF Processing
+pdf2image
+
+# Configuration
+PyYAML
+
+# Validation & Fuzzy Matching
+rapidfuzz
+
+# Date Parsing
+python-dateutil
+
+# Progress Bars
+tqdm
